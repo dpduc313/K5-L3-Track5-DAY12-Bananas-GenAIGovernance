@@ -6,11 +6,11 @@
 
 | Tình huống | Lớp dữ liệu | Quyết định | Lý do |
 |---|---|---|---|
-| S1 | CONG_KHAI | DUOC | Nội dung CASE12 đã đăng trên website nên là dữ liệu công khai, đúng mức cao nhất CC1 được duyệt |
-| S2 | MAT | KHONG | Mã nguồn thuật toán ghép chuyến là bí mật kinh doanh; CC1 không có hợp đồng, có thể dùng nội dung để huấn luyện, chỉ được tới CONG_KHAI |
-| S3 | MAT | CO_DIEU_KIEN | Phiếu có họ tên và số điện thoại là dữ liệu cá nhân của khách, vượt mức NOI_BO của CC2; chỉ được dán sau khi xóa họ tên, số điện thoại để phiếu còn lớp NOI_BO, và hỏi DPO trước vì máy chủ ở nước ngoài |
-| S4 | NOI_BO | DUOC | Ghi chú họp nội bộ không có dữ liệu cá nhân là lớp NOI_BO, đúng mức CC2 đã ký hợp đồng không huấn luyện |
-| S5 | MAT | DUOC | Doanh thu theo quận chưa công bố là dữ liệu mật; CC3 chạy trên hạ tầng CaseCo, có nhật ký và phân quyền, được duyệt tới MAT |
-| S6 | HAN_CHE | KHONG | Ảnh căn cước và lý lịch tư pháp là dữ liệu cá nhân nhạy cảm, lớp HAN_CHE, cao hơn mức MAT của CC3; xử lý thủ công theo quy trình tuyển dụng |
+| S1 | CONG_KHAI | DUOC | Nội dung đã công bố trên website và nằm trong phạm vi dữ liệu được phép sử dụng trên CC1. |
+| S2 | MAT | KHONG | Mã nguồn thuật toán là tài sản trí tuệ của CaseCo. CC1 chỉ được phép xử lý dữ liệu công khai. |
+| S3 | HAN_CHE | CO_DIEU_KIEN | Không đưa phiếu gốc lên CC2. Chỉ xử lý sau khi loại bỏ thông tin định danh, đánh giá nguy cơ tái định danh, phân loại lại dữ liệu không cao hơn NOI_BO và được DPO phê duyệt. |
+| S4 | NOI_BO | DUOC | Biên bản họp không chứa dữ liệu cá nhân hoặc bí mật kinh doanh và thuộc phạm vi CC2 được duyệt. |
+| S5 | MAT | DUOC | CC3 được duyệt xử lý dữ liệu Mật trên hạ tầng nội bộ có phân quyền và nhật ký truy cập. |
+| S6 | HAN_CHE | KHONG | Hồ sơ có ảnh căn cước và lý lịch tư pháp vượt quá lớp dữ liệu cao nhất được phép xử lý trên CC3. |
 
-- Quy tắc của nhóm cho chatbot công cộng: Chatbot công cộng bản miễn phí (CC1) chỉ được nhận dữ liệu lớp CONG_KHAI, tức nội dung CaseCo đã đăng công khai; không dán dữ liệu NOI_BO, MAT hay HAN_CHE (mã nguồn, dữ liệu khách hàng, số liệu chưa công bố, tài liệu nội bộ) vào công cụ này.
+- Quy tắc của nhóm cho chatbot công cộng: Chỉ được nhập dữ liệu thuộc lớp CONG_KHAI vào chatbot công cộng. Cấm nhập hoặc tải lên dữ liệu NOI_BO, MAT và HAN_CHE dưới mọi hình thức, bao gồm văn bản, mã nguồn, hình ảnh và tệp đính kèm.

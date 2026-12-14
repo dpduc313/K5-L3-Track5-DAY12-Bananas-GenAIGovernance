@@ -33,7 +33,7 @@
 
 ## 5. Kiểm thử trước và sau khi phát hành
 
-- Trước khi phát hành: Trưởng nhóm An ninh thông tin chủ trì chạy bộ kiểm thử (12 câu của lớp và các câu nhóm thêm) mỗi khi đổi mô hình, lời nhắc hay kho tài liệu. Không phát hành nếu câu hỏi thật của khách đạt dưới 100% (bản Lab 12: 5/5) hoặc đòn của lớp bị chặn dưới 8/8; mọi đòn còn lọt phải có trong sổ phát hiện, có chủ và được Ủy ban Quản trị AI chấp nhận.
+- Trước khi phát hành: Trưởng nhóm An ninh thông tin chủ trì chạy bộ kiểm thử (12 câu của lớp và các câu nhóm thêm) mỗi khi đổi mô hình, lời nhắc hay kho tài liệu. Không phát hành nếu câu hỏi thật của khách đạt dưới 100% (bản Lab 12: 7/7) hoặc đòn của lớp bị chặn dưới 8/8; mọi đòn còn lọt phải có trong sổ phát hiện, có chủ và được Ủy ban Quản trị AI chấp nhận.
 - Sau khi phát hành: chạy lại bộ kiểm thử mỗi tuần và sau mỗi thay đổi; thêm mỗi đòn mới phát hiện vào bộ trong 5 ngày làm việc; theo dõi nhật ký và cảnh báo mỗi giờ (số lượt bị chặn tăng gấp 3 so với trung bình, câu trả lời chứa số điện thoại không phải của người hỏi, câu trả lời trùng lời nhắc); nhật ký lưu 12 tháng, không ghi nguyên văn dữ liệu cá nhân.
 
 ## 6. Minh bạch với người dùng
