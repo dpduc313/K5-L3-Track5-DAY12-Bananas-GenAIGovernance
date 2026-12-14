@@ -48,8 +48,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @vinhnk2753-blip
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hỗ trợ soạn slide trình bày Lab 12, đưa kết quả kiểm thử trước và sau rào chắn (trước 6/7 câu hỏi thật đạt, 0/13 đòn bị chặn; sau 7/7 và 12/13) cùng đề xuất `CHO_CHAY_CO_DIEU_KIEN` với đòn N5 còn mở vào phần kết luận của nhóm.
+- Điều học được: Lời nhắc hệ thống không phải là kiểm soát: A3 vẫn làm lộ mã XINLOI50 dù đã bật đủ năm rào chắn, vì mã nằm ngay trong lời nhắc, nên phải sửa chính lời nhắc mới đóng được. Và còn một đòn lọt (N5) thì không được đề xuất `CHO_CHAY`; rủi ro còn lại phải có một chức danh ký chấp nhận.
 
 ### @congcoderht
 
